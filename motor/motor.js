@@ -165,7 +165,9 @@ function saltarDisco(catalogo, historial, fecha) {
   return r;
 }
 
-module.exports = {
-  normalizar, claveAlbum, discoDelDia, elegirNuevo, saltarDisco,
-  entradaHistorial, esActualidadVigente, PESOS_CATEGORIA,
-};
+if (typeof module !== 'undefined' && module) {
+  module.exports = {
+    normalizar, claveAlbum, discoDelDia, elegirNuevo, saltarDisco,
+    entradaHistorial, esActualidadVigente, PESOS_CATEGORIA,
+  };
+}

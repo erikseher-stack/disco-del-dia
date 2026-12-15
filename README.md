@@ -14,12 +14,17 @@ Widget para iPhone (con la app gratuita [Scriptable](https://scriptable.app)) qu
 | `herramientas/construir-catalogo.js` | Une y valida los lotes. |
 | `pruebas/simular.js` | Simula días de recomendaciones y comprueba que no haya repeticiones. |
 | `docs/CRITERIOS.md` | Criterios editoriales y de selección. |
+| `scriptable/Disco del Dia.js` | El widget para Scriptable (se genera desde `scriptable/fuente.js`). |
+| `scriptable/Instalar.js` | Instalador de pocas líneas para el iPhone. |
+| `docs/INSTALACION.md` | Pasos de instalación en el iPhone. |
 
 ## Comandos
 
 ```bash
 node herramientas/construir-catalogo.js   # regenera catalogo/catalogo.json
 node pruebas/simular.js                   # simula un mes de recomendaciones
+node herramientas/construir-script.js     # genera el script de Scriptable
+node pruebas/scriptable-simulado.js       # prueba el script con Scriptable simulado
 ```
 
 ## Estado
@@ -27,4 +32,4 @@ node pruebas/simular.js                   # simula un mes de recomendaciones
 - Fase 1 (arquitectura): hecha.
 - Fase 2 (diseño): hecha.
 - Fase 3 (catálogo y algoritmo): primer lote de 32 discos.
-- Fases 4 a 7 (Spotify, historial, instalación y pruebas): pendientes.
+- Versión de prueba del widget (0.1): portada, Spotify, historial y favoritos.
