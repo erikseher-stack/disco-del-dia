@@ -1,0 +1,130 @@
+[
+  {
+    "id": "aldous-harding--train-on-the-island",
+    "artista": "Aldous Harding",
+    "titulo": "Train on the Island",
+    "anio": 2026,
+    "fecha_salida": "2026-05-08",
+    "genero": "Indie folk · art pop",
+    "familia": "indie-alternativa",
+    "pais": "Nueva Zelanda",
+    "region": "oceania",
+    "categoria": "actualidad",
+    "frase": "La cantautora más imprevisible del folk actual firma uno de los discos del año.",
+    "porque": "Aldous Harding escribe canciones que parecen sencillas hasta que te das cuenta de que nada está donde esperabas: voces que cambian de personaje, letras crípticas, melodías que se tuercen. Su quinto disco ha sido uno de los más aclamados de 2026: aparece en el top 10 de Pitchfork y de Mondo Sonoro, y Metacritic le da 87 sobre 100 a partir de catorce críticas.",
+    "contexto": "Llega cuatro años después de Warm Chris (2022) y vuelve a estar producido por John Parish, su colaborador desde hace casi una década. Se grabó en los estudios Rockfield, en Gales, y lo publica 4AD. Antes salieron los sencillos «One Stop», «Venus in the Zinnia», con H. Hawkline, y «Coats».",
+    "fijate": [
+      "«Train on the Island»: la canción titular, que varias críticas señalan como el centro del disco.",
+      "Los cambios de voz de Harding, que interpreta cada canción como un personaje distinto.",
+      "La producción de John Parish: mucho espacio, pocos instrumentos, todo muy cerca.",
+      "«Venus in the Zinnia»: el dúo con H. Hawkline."
+    ],
+    "critico": "No intentes descifrarlo a la primera: déjate llevar por su rareza. A la tercera escucha ya no podrás soltarlo.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Train_on_the_Island",
+      "https://www.yearendlists.com/2026/pitchfork-the-50-best-albums-of-2026",
+      "https://www.mondosonoro.com/blog-musica/mejores-discos-2026-internacional/"
+    ]
+  },
+  {
+    "id": "souad-massi--zagate",
+    "artista": "Souad Massi",
+    "titulo": "Zagate",
+    "anio": 2026,
+    "genero": "Chaabi · folk · rock",
+    "familia": "tradicional-fusion",
+    "pais": "Argelia (vive en Francia)",
+    "region": "africa",
+    "categoria": "actualidad",
+    "frase": "Una voz argelina entre dos orillas canta a la rabia, el exilio y la esperanza.",
+    "porque": "Souad Massi lleva más de veinte años uniendo el folk, el chaabi argelino y el rock con una voz cálida y una guitarra acústica inconfundible. Zagate es su disco más crudo y variado, y Mondo Sonoro lo ha elegido el mejor disco de músicas del mundo de 2026. Laúd, ney, guitarras eléctricas y un piano Rhodes conviven con canciones sobre la libertad y la dignidad humana.",
+    "contexto": "Nacida en Bab El Oued, en Argel, Massi estudió ingeniería civil antes de dedicarse a la música, cantó en un grupo de rock en los años duros de Argelia y lleva más de dos décadas entre Argelia y Francia. El título viene de «ça se gâte», «la cosa se pone fea», una expresión francesa adaptada en Argelia. Lo produce el guitarrista británico Justin Adams y es su noveno disco de estudio.",
+    "fijate": [
+      "«D'ici, de là-bas», con Gaël Faye: un dúo sobre vivir entre dos países.",
+      "«Chibani»: guitarras con aire sahariano, cercanas al blues del desierto.",
+      "El ney, la flauta de caña árabe, junto a la guitarra eléctrica.",
+      "Cómo pasa del árabe al francés según lo que quiere decir."
+    ],
+    "critico": "Un disco para escuchar con atención a la voz: hay rabia, pero sobre todo hay una enorme dignidad.",
+    "fuentes": [
+      "https://maxazine.com/2026/01/29/souad-massi-zagate/",
+      "https://www.mondosonoro.com/blog-musica/mejoes-discos-2026-world-music/"
+    ]
+  },
+  {
+    "id": "marina-herlop--dja-dja",
+    "artista": "Marina Herlop",
+    "titulo": "Dja Dja",
+    "anio": 2026,
+    "fecha_salida": "2026-10-09",
+    "genero": "Pop experimental · electrónica",
+    "familia": "experimental",
+    "pais": "España (Cataluña)",
+    "region": "espana",
+    "categoria": "actualidad",
+    "frase": "Piano clásico, voces procesadas y gamelán: el pop del futuro se hace en Barcelona.",
+    "porque": "Marina Herlop es una de las artistas españolas más originales del momento. Con formación de pianista clásica, construye canciones con su voz multiplicada, electrónica y ritmos poco habituales. Dja Dja es su disco más directo hasta ahora, y la revista Mindies lo sitúa entre los tres mejores discos nacionales de 2026.",
+    "contexto": "Tras Pripyat y Nekkuja, Herlop publica Dja Dja por primera vez de forma independiente. Lo concibió siguiendo la estructura del viaje del héroe y mezcla sonidos sintéticos con su piano y su voz. Según Mindies, incluye gamelán grabado en Bali y coros procesados con ecos gallegos.",
+    "fijate": [
+      "«Jaque» y «Siete mares», dos de las piezas más destacadas por la crítica.",
+      "«Average evil»: la percusión de tipo gamelán.",
+      "«As meigas»: el guiño a Galicia en los coros.",
+      "Cómo su voz pasa de instrumento rítmico a melodía en un mismo tema."
+    ],
+    "critico": "Escúchalo con auriculares y sin prejuicios: es extraño, sí, pero también muy hermoso.",
+    "fuentes": [
+      "https://www.mindies.es/especial/mejores-discos-nacionales-2026/",
+      "https://www.thelineofbestfit.com/albums/marina-herlop-relishes-in-instinct-on-dja-dja"
+    ]
+  },
+  {
+    "id": "lido-pimienta--caribenya",
+    "artista": "Lido Pimienta",
+    "titulo": "Caribenya",
+    "anio": 2026,
+    "genero": "Cumbia · dembow · pop latino",
+    "familia": "pop",
+    "pais": "Colombia (vive en Canadá)",
+    "region": "latinoamerica",
+    "categoria": "actualidad",
+    "frase": "Cumbia, dembow y reggae digital para defender la alegría como forma de resistencia.",
+    "porque": "Lido Pimienta escribe, arregla y produce su música, y la mezcla de percusión afrocolombiana con electrónica y pop. Caribenya es la cara festiva de su anterior trabajo, La Belleza (2025), hecho con orquesta: aquí manda el baile, con cumbia, dembow y reggae digital, e invitadas como Nelly Furtado. Mondo Sonoro lo incluye entre los mejores discos de músicas del mundo de 2026.",
+    "contexto": "Pimienta ganó en 2017 el Polaris, el premio más importante de la música canadiense, con La Papessa, por delante de Leonard Cohen o Feist. Publica ahora en el sello ANTI-. Caribenya y La Belleza se editan juntos en un disco físico doble.",
+    "fijate": [
+      "La percusión afrocolombiana, que sostiene incluso los temas más electrónicos.",
+      "La voz de Pimienta, que pasa de la ternura al grito.",
+      "La colaboración con Nelly Furtado.",
+      "El contraste con La Belleza: escucha luego una canción de cada uno."
+    ],
+    "critico": "Un disco para subir el ánimo sin apagar la cabeza. Ponlo cuando necesites energía.",
+    "fuentes": [
+      "https://www.anti.com/releases/caribenya/",
+      "https://www.mondosonoro.com/blog-musica/mejoes-discos-2026-world-music/"
+    ]
+  },
+  {
+    "id": "sideshow--tigray-funk",
+    "artista": "Sideshow",
+    "titulo": "Tigray Funk",
+    "anio": 2026,
+    "genero": "Hip-hop alternativo",
+    "familia": "hiphop",
+    "pais": "Estados Unidos (nacido en Etiopía)",
+    "region": "norteamerica",
+    "categoria": "actualidad",
+    "frase": "Treinta y dos pistas de rap alternativo convertidas en una fábula sobre depredadores y presas.",
+    "porque": "Sideshow es uno de los raperos más singulares del underground estadounidense, y Pitchfork ha colocado Tigray Funk en el número 9 de sus mejores discos de 2026. Es un disco largo y caótico, con producciones glitch, agresivas y a ratos nostálgicas, en el que cinco interludios cuentan una fábula sobre cómo los animales se convirtieron en depredadores y presas.",
+    "contexto": "HaileMariam Kassa nació en Etiopía, es de origen tigriña y pasó allí sus primeros años antes de crecer entre el área de Washington D.C. y Los Ángeles. Es su séptimo proyecto, con producción de Tony Seltzer, SURFGANG y randomblackdude, entre otros. Las letras hablan de adicciones, violencia, desigualdad y la esperanza de romper esos ciclos.",
+    "fijate": [
+      "Los interludios que construyen la fábula animal.",
+      "La mezcla de estilos de rap de la costa este y de Los Ángeles en su manera de rapear.",
+      "Las producciones fragmentadas, llenas de cortes y texturas raras.",
+      "El título: una referencia directa a sus raíces en Tigray, en el norte de Etiopía."
+    ],
+    "critico": "No es un disco cómodo, pero sí uno de los más personales del rap de este año. Escúchalo por partes si hace falta.",
+    "fuentes": [
+      "https://firebirdmagazine.com/reviews/how-predators-and-prey-came-to-be-tigray-funk-by-sideshow",
+      "https://www.yearendlists.com/2026/pitchfork-the-50-best-albums-of-2026"
+    ]
+  }
+]
